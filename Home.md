@@ -1,4 +1,7 @@
-#What is Binda
+Welcome to the Wiki for Binda.
+
+#What is Binda?
+
 [ReadMe](https://github.com/minton/Binda#readme)
 
 #Examples
