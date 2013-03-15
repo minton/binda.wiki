@@ -1,5 +1,3 @@
-## Binding to a TreeView
-
 TreeView binding expects your source to have an IEnumerable<T> property with a name that matches a TreeView control on your form.
 Suppose you have a model and a form like so:
 ```c#
