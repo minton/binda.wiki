@@ -1,5 +1,3 @@
-## Binding a Collection and Item to a ListControl
-
 Binda supports binding a Collection and Item to a ListControl, like a ComboBox.
 Suppose you have a model like so:
 ```c#
