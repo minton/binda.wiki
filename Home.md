@@ -1,10 +1,10 @@
 Welcome to the Wiki for Binda.
 
-#What is Binda?
+# What is Binda?
 
 [ReadMe](https://github.com/minton/Binda#readme)
 
-#Examples
+# Examples
 
 [Using Property Aliases](https://github.com/minton/Binda/wiki/Using-Property-Aliases)
 
